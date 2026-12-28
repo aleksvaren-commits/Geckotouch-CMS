@@ -31,8 +31,12 @@ node -e "require('fs').copyFileSync(process.execPath,'dist\\GeckotouchCMS.exe')"
 if errorlevel 1 goto failed
 if exist icon.ico (
   call npm install rcedit --no-save --no-audit --no-fund >>"%LOG%" 2>&1
-  if errorlevel 1 echo WARNING: rcedit install failed; continuing.
-  node seticon.mjs >>"%LOG%" 2>&1
+  if errorlevel 1 (
+    echo WARNING: rcedit install failed; continuing without custom EXE icon.
+  ) else (
+    node seticon.mjs >>"%LOG%" 2>&1
+    if errorlevel 1 echo WARNING: custom EXE icon could not be applied; continuing.
+  )
 )
 call npx --yes postject dist\GeckotouchCMS.exe NODE_SEA_BLOB sea-prep.blob --sentinel-fuse NODE_SEA_FUSE_fce680ab2cc467b6e072b8b5df1996b2 >>"%LOG%" 2>&1
 if errorlevel 1 goto failed
