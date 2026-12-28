@@ -22,6 +22,8 @@ set "ISCC="
 for %%P in ("%ProgramFiles(x86)%\Inno Setup 7" "%ProgramFiles%\Inno Setup 7" "%LocalAppData%\Programs\Inno Setup 7" "%ProgramFiles(x86)%\Inno Setup 6" "%ProgramFiles%\Inno Setup 6" "%LocalAppData%\Programs\Inno Setup 6") do if exist "%%~P\ISCC.exe" if not defined ISCC set "ISCC=%%~P\ISCC.exe"
 if not defined ISCC goto no_inno
 
+if not exist dist mkdir dist
+
 echo [1/3] Building server EXE...
 node --experimental-sea-config sea-config.json >>"%LOG%" 2>&1
 if errorlevel 1 goto failed
