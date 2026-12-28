@@ -1,0 +1,25 @@
+{
+  "main": "server.js",
+  "output": "sea-prep.blob",
+  "disableExperimentalSEAWarning": true,
+  "assets": {
+    "admin.html": "admin.html",
+    "player.html": "player.html",
+    "fonts/arial-400.woff": "fonts/arial-400.woff",
+    "fonts/arial-700.woff": "fonts/arial-700.woff",
+    "fonts/comic-400.woff": "fonts/comic-400.woff",
+    "fonts/comic-700.woff": "fonts/comic-700.woff",
+    "fonts/courier-400.woff": "fonts/courier-400.woff",
+    "fonts/courier-700.woff": "fonts/courier-700.woff",
+    "fonts/firasans-400.woff": "fonts/firasans-400.woff",
+    "fonts/firasans-700.woff": "fonts/firasans-700.woff",
+    "fonts/lora.woff": "fonts/lora.woff",
+    "fonts/montserrat.woff": "fonts/montserrat.woff",
+    "fonts/opensans.woff": "fonts/opensans.woff",
+    "fonts/roboto.woff": "fonts/roboto.woff",
+    "fonts/times-400.woff": "fonts/times-400.woff",
+    "fonts/times-700.woff": "fonts/times-700.woff",
+    "fonts/verdana-400.woff": "fonts/verdana-400.woff",
+    "fonts/verdana-700.woff": "fonts/verdana-700.woff"
+  }
+}

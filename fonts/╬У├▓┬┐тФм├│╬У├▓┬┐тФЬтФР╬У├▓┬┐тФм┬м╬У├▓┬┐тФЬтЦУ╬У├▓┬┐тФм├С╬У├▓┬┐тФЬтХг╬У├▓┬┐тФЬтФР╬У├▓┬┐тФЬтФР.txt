@@ -1,0 +1,4 @@
+Шрифты, встроенные в ExpertDS (сокращены до латиницы и кириллицы). Все распространяются по свободным лицензиям, разрешающим встраивание:
+Roboto (Apache 2.0), Montserrat (SIL OFL 1.1), Open Sans (SIL OFL 1.1), Fira Sans (SIL OFL 1.1), Lora (SIL OFL 1.1),
+Comic Relief (SIL OFL 1.1), Liberation Sans / Serif / Mono (SIL OFL 1.1; в списке показаны как Arial, Times New Roman, Courier New),
+DejaVu Sans (свободная лицензия Bitstream Vera / DejaVu; в списке показан как Verdana).

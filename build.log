@@ -1,0 +1,110 @@
+Geckotouch CMS build started: 28.12.2026 16:34:51,43
+Wrote single executable preparation blob to sea-prep.blob
+
+up to date in 4s
+rcedit --set-icon -> код 0
+rcedit --set-version-string -> код 0
+Иконка записана в dist/GeckotouchCMS.exe
+[36mStart injection of NODE_SEA_BLOB in dist\GeckotouchCMS.exe...[0m
+[32m💉 Injection done![0m
+  Определение проектов для восстановления...
+  Все проекты обновлены для восстановления.
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: обнаружены конфликты между разными версиями "WindowsBase", разрешить которые не удалось. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Произошел конфликт между "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" и "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Выбрано "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35", поскольку оно являлось основным, в отличии от "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Ссылки, зависящие от "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" [C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll]. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Элемент файла проекта содержит, что вызвало ссылку "C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref/net8.0/WindowsBase.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Зависимые или унифицированные ссылки для "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" []. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Элемент файла проекта содержит, что вызвало ссылку "C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\buildTransitive\..\\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
+  GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\bin\Release\net8.0-windows\win-x64\GeckotouchDesktop.dll
+  GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\
+�����஢��� 䠩���:         1.
+Inno Setup 7 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 7.1.1
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Program Files\Inno Setup 7\ISPPBuiltins.iss
+Parsing [Setup] section, line 2
+Parsing [Setup] section, line 3
+Parsing [Setup] section, line 4
+Parsing [Setup] section, line 5
+Parsing [Setup] section, line 6
+Parsing [Setup] section, line 7
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+Parsing [Languages] section, line 21
+   Reading file: C:\Program Files\Inno Setup 7\Languages\Russian.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 21
+   Reading file: C:\Program Files\Inno Setup 7\Languages\Russian.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Dirs] section, line 31
+Parsing [Icons] section, line 34
+Parsing [Icons] section, line 35
+Parsing [Icons] section, line 36
+Parsing [Registry] section, line 47
+Parsing [Registry] section, line 48
+Parsing [InstallDelete] section, line 40
+Parsing [InstallDelete] section, line 41
+Parsing [InstallDelete] section, line 42
+Parsing [InstallDelete] section, line 43
+Parsing [Run] section, line 52
+Parsing [Run] section, line 53
+Parsing [Run] section, line 54
+Parsing [Run] section, line 55
+Parsing [Run] section, line 56
+Parsing [Run] section, line 59
+Parsing [UninstallRun] section, line 62
+Parsing [UninstallRun] section, line 63
+Parsing [UninstallRun] section, line 64
+Parsing [UninstallRun] section, line 65
+Parsing [Files] section, line 24
+Parsing [Files] section, line 25
+Parsing [Files] section, line 26
+Parsing [Files] section, line 27
+Compiling [Code] section
+Deleting Geckotouch-CMS-Setup.exe from output directory
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\dist\GeckotouchCMS.exe
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\icon.ico
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\tray.vbs
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\GeckotouchDesktop.exe
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\GeckotouchDesktop.pdb
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\icon.ico
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+
+
+Successful compile (93,797 sec). Resulting Setup program filename is:
+C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\dist\Geckotouch-CMS-Setup.exe
