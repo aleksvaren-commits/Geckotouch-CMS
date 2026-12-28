@@ -1,4 +1,4 @@
-// Geckotouch CMS 1.1.0: медиатека и виджет таблиц; нужен только Node.js 18+
+// Geckotouch CMS 1.1.26: сервер/API и медиатека; сборка SEA рассчитана на Node.js 22 LTS.
 const http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto'),os=require('os'),zlib=require('zlib');
 const sea=(()=>{try{return require('node:sea')}catch{return null}})(),IS_SEA=!!(sea&&sea.isSea&&sea.isSea());
 // Данные: в Windows это C:\ProgramData\Geckotouch (переживает обновление программы)

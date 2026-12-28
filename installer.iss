@@ -1,7 +1,7 @@
 [Setup]
 AppId=GeckotouchCMS
 AppName=Geckotouch CMS
-AppVersion=0.8.7
+AppVersion=1.1.26
 AppPublisher=Geckotouch
 DefaultDirName={autopf}\Geckotouch CMS
 DisableProgramGroupPage=yes

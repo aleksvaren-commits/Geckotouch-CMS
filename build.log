@@ -1,7 +1,8 @@
-Geckotouch CMS build started: 29.12.2026  0:34:22,67
+Geckotouch CMS build started: 29.12.2026  1:42:31,10
 Wrote single executable preparation blob to sea-prep.blob
+npm warn deprecated rcedit@5.0.2: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
-up to date in 968ms
+changed 1 package in 1s
 rcedit --set-icon -> код 0
 rcedit --set-version-string -> код 0
 Иконка записана в dist/GeckotouchCMS.exe
@@ -20,6 +21,7 @@ C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412
 C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
 C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Элемент файла проекта содержит, что вызвало ссылку "C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
 C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\buildTransitive\..\\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\Program.cs(100,86): warning CS8604: Возможно, аргумент-ссылка, допускающий значение NULL, для параметра "prototype" в "Font.Font(Font prototype, FontStyle newStyle)". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
   GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\bin\Release\net8.0-windows\win-x64\GeckotouchDesktop.dll
   GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\
 �����஢��� 䠩���:         1.
@@ -102,9 +104,12 @@ Creating setup files
    Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\GeckotouchDesktop.exe
    Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\GeckotouchDesktop.pdb
    Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\icon.ico
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\Microsoft.Web.WebView2.Core.xml
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\Microsoft.Web.WebView2.WinForms.xml
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\Microsoft.Web.WebView2.Wpf.xml
    Compressing Setup program executable
    Updating version info (Setup.exe)
 
 
-Successful compile (77,000 sec). Resulting Setup program filename is:
+Successful compile (45,454 sec). Resulting Setup program filename is:
 C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\dist\Geckotouch-CMS-Setup.exe
