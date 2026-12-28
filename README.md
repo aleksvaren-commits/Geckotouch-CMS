@@ -1,37 +1,29 @@
-# Geckotouch CMS 0.8.5 — Windows desktop host update
+# Geckotouch CMS — source project
 
-## Что изменено
+Current release target: **1.1.26**.
 
-- Управление CMS открывается в отдельном нативном окне Windows на Microsoft Edge WebView2, а не во внешнем Edge/Chrome.
-- Крестик окна скрывает его и оставляет программу работающей в системном трее.
-- Двойной щелчок по значку или команда «Открыть Geckotouch CMS» возвращает то же окно.
-- В меню трея доступны адрес плеера, журнал сервера, перезапуск сервера, сброс пароля и полный выход.
-- Команда «Выход» завершает оболочку и процесс сервера.
-- Повторный запуск ярлыка не создаёт второе окно: уже работающая оболочка получает команду показать существующее окно.
-- Установщик завершает старую оболочку и сервер перед заменой файлов. Данные в `%ProgramData%\Geckotouch` не удаляются при обновлении.
+## Contents
+- `server.js` — Node.js server/API.
+- `admin.html`, `player.html` — CMS administration interface and Web Player.
+- `fonts/` — bundled web fonts and license notices.
+- `desktop/` — Windows desktop host source (.NET 8 / WebView2).
+- `build.bat`, `installer.iss` — Windows build and installer scripts.
+- `optional-patches/` — optional source patches.
 
-## Сборка установщика
+## Build prerequisites
+- Windows x64
+- Node.js 22 LTS
+- .NET 8 SDK
+- Inno Setup 6 or 7
+- Internet access for first-time dependency restore
 
-Сборка выполняется на Windows x64. Требуются:
+Run `build.bat` from this directory. The generated installer is written to `dist/`.
 
-1. Node.js 22 LTS (для сборки Node SEA-сервера).
-2. .NET 8 SDK.
-3. Inno Setup 6 или 7.
-4. Интернет во время первой сборки для восстановления NuGet-пакета WebView2 и npm-инструментов.
+## Web Player 1.1.26 change
+The player now schedules an initial viewport fit after rendering its zones and recalculates on resize, orientation, fullscreen, and Visual Viewport changes.
 
-Запустите `build.bat`. Результат — `dist\Geckotouch-CMS-Setup.exe`.
+## Repository hygiene
+Generated binaries and build outputs are excluded by `.gitignore`. Keep release installers and portable EXE files in GitHub Releases or another artifact store, not in the source tree.
 
-На компьютере, где будет работать CMS, должен быть установлен **Microsoft Edge WebView2 Runtime (Evergreen)**. Обычно он уже присутствует вместе с Microsoft Edge. Если его нет, приложение покажет предложение открыть страницу установки.
-
-## Структура
-
-- `server.js`, `sea-config.json` — сервер и его Node SEA-конфигурация.
-- `admin.html`, `player.html`, `fonts/` — интерфейс CMS и плеера.
-- `desktop/` — исходный код оконной оболочки WebView2.
-- `tray.vbs` — тихий запуск оболочки из автозагрузки/ярлыка трея.
-- `installer.iss` — сценарий Inno Setup.
-- `dist/` — выходные EXE и установщик после сборки.
-
-## Важное о проверке
-
-В этой среде Windows/.NET Desktop и WebView2 недоступны, поэтому новый C#-хост и Inno Setup здесь не скомпилированы и не запускались. Исходники и сценарии сборки подготовлены; финальную проверку закрытия в трей, повторного открытия, выхода и обновления нужно выполнить после `build.bat` на Windows.
+## Validation status
+This archive is a cleaned source candidate. It has not been built or runtime-tested on Windows; test `/player` in a normal browser window and on target panels before publishing a production release.

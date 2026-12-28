@@ -209,11 +209,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Claude\\EXE\\desktop\\GeckotouchDesktop.csproj",
+      "projectUniqueName": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Soft\\Geckotouch-CMS\\desktop\\GeckotouchDesktop.csproj",
       "projectName": "GeckotouchDesktop",
-      "projectPath": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Claude\\EXE\\desktop\\GeckotouchDesktop.csproj",
+      "projectPath": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Soft\\Geckotouch-CMS\\desktop\\GeckotouchDesktop.csproj",
       "packagesPath": "C:\\Users\\Varenitsa_A\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Claude\\EXE\\desktop\\obj\\",
+      "outputPath": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Soft\\Geckotouch-CMS\\desktop\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Varenitsa_A\\AppData\\Roaming\\NuGet\\NuGet.Config"

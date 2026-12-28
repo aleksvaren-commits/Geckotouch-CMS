@@ -1,7 +1,7 @@
-Geckotouch CMS build started: 28.12.2026 16:34:51,43
+Geckotouch CMS build started: 29.12.2026  0:34:22,67
 Wrote single executable preparation blob to sea-prep.blob
 
-up to date in 4s
+up to date in 968ms
 rcedit --set-icon -> код 0
 rcedit --set-version-string -> код 0
 Иконка записана в dist/GeckotouchCMS.exe
@@ -9,19 +9,19 @@ rcedit --set-version-string -> код 0
 [32m💉 Injection done![0m
   Определение проектов для восстановления...
   Все проекты обновлены для восстановления.
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: обнаружены конфликты между разными версиями "WindowsBase", разрешить которые не удалось. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Произошел конфликт между "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" и "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Выбрано "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35", поскольку оно являлось основным, в отличии от "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Ссылки, зависящие от "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" [C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll]. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Элемент файла проекта содержит, что вызвало ссылку "C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref/net8.0/WindowsBase.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Зависимые или унифицированные ссылки для "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" []. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Элемент файла проекта содержит, что вызвало ссылку "C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\buildTransitive\..\\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\GeckotouchDesktop.csproj]
-  GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\bin\Release\net8.0-windows\win-x64\GeckotouchDesktop.dll
-  GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: обнаружены конфликты между разными версиями "WindowsBase", разрешить которые не удалось. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277: Произошел конфликт между "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" и "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Выбрано "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35", поскольку оно являлось основным, в отличии от "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Ссылки, зависящие от "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" [C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll]. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Элемент файла проекта содержит, что вызвало ссылку "C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref\net8.0\WindowsBase.dll". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.34\ref/net8.0/WindowsBase.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:     Зависимые или унифицированные ссылки для "WindowsBase, Version=5.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" []. [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:         C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:           Элемент файла проекта содержит, что вызвало ссылку "C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll". [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+C:\Program Files\dotnet\sdk\8.0.428\Microsoft.Common.CurrentVersion.targets(2412,5): warning MSB3277:             C:\Users\Varenitsa_A\.nuget\packages\microsoft.web.webview2\1.0.2903.40\buildTransitive\..\\lib_manual\net5.0-windows10.0.17763.0\Microsoft.Web.WebView2.Wpf.dll [C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\GeckotouchDesktop.csproj]
+  GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\bin\Release\net8.0-windows\win-x64\GeckotouchDesktop.dll
+  GeckotouchDesktop -> C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\
 �����஢��� 䠩���:         1.
 Inno Setup 7 Command-Line Compiler
 Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
@@ -96,15 +96,15 @@ Deleting Geckotouch-CMS-Setup.exe from output directory
 Creating setup files
    Verification successful
    Updating icons (Setup.exe)
-   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\dist\GeckotouchCMS.exe
-   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\icon.ico
-   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\tray.vbs
-   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\GeckotouchDesktop.exe
-   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\GeckotouchDesktop.pdb
-   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\desktop\publish\icon.ico
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\dist\GeckotouchCMS.exe
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\icon.ico
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\tray.vbs
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\GeckotouchDesktop.exe
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\GeckotouchDesktop.pdb
+   Compressing: \\?\C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\desktop\publish\icon.ico
    Compressing Setup program executable
    Updating version info (Setup.exe)
 
 
-Successful compile (93,797 sec). Resulting Setup program filename is:
-C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Claude\EXE\dist\Geckotouch-CMS-Setup.exe
+Successful compile (77,000 sec). Resulting Setup program filename is:
+C:\Users\Varenitsa_A\YandexDisk-whitepsycho\AleksZONE\Soft\Geckotouch-CMS\dist\Geckotouch-CMS-Setup.exe

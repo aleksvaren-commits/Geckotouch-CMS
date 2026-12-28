@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "v7lUzDIpF8g=",
+  "dgSpecHash": "XdaWoc32UwY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Claude\\EXE\\desktop\\GeckotouchDesktop.csproj",
+  "projectFilePath": "C:\\Users\\Varenitsa_A\\YandexDisk-whitepsycho\\AleksZONE\\Soft\\Geckotouch-CMS\\desktop\\GeckotouchDesktop.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Varenitsa_A\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.34\\microsoft.net.illink.tasks.8.0.34.nupkg.sha512",
     "C:\\Users\\Varenitsa_A\\.nuget\\packages\\microsoft.web.webview2\\1.0.2903.40\\microsoft.web.webview2.1.0.2903.40.nupkg.sha512",

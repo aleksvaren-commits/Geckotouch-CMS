@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeckotouchDesktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9e9045894a580f2cade024bd56057fa37d2c40b")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeckotouchDesktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeckotouchDesktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

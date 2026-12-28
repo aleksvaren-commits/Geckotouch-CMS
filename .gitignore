@@ -1,0 +1,16 @@
+# Generated Windows builds
+dist/
+desktop/bin/
+desktop/obj/
+desktop/publish/
+
+# Installed dependencies
+node_modules/
+
+# Generated Node SEA blob
+sea-prep.blob
+
+# Build output
+build.log
+*.log
+*.tmp

@@ -1366,9 +1366,8 @@ function render(){
    if(n==='tick'){const seconds=Math.max(18,Math.min(90,(s.textContent.length||40)*.32));s.style.setProperty('--marquee-duration',seconds+'s')}
    d.append(s)}});
  ['main','main2','main3','main4'].forEach((zone,i)=>{if($(`[data-z=${zone}]`))startSlot(zone,cfg[['items','items2','items3','items4'][i]])});
- // Первичная подгонка обязательна: resize может не происходить после загрузки страницы.
- requestAnimationFrame(fit)
-}
+  // Initial layout: resize may not fire on a normal page load.
+  requestAnimationFrame(fit)}
 
 // ---- Плейлисты: каждая зона с медиа играет свой плейлист независимо ----
 const slots=[];
@@ -1546,10 +1545,10 @@ async function poll(){
   wait=4500}
  setTimeout(poll,wait)}
 const scheduleFit=()=>requestAnimationFrame(fit);
-addEventListener('resize',scheduleFit,{passive:true});
-addEventListener('orientationchange',scheduleFit,{passive:true});
-document.addEventListener('fullscreenchange',scheduleFit);
-if(window.visualViewport){visualViewport.addEventListener('resize',scheduleFit,{passive:true});visualViewport.addEventListener('scroll',scheduleFit,{passive:true})}
+ addEventListener('resize',scheduleFit,{passive:true});
+ addEventListener('orientationchange',scheduleFit,{passive:true});
+ document.addEventListener('fullscreenchange',scheduleFit);
+ if(window.visualViewport){visualViewport.addEventListener('resize',scheduleFit,{passive:true});visualViewport.addEventListener('scroll',scheduleFit,{passive:true})}
 addEventListener('click',()=>{try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}catch{}});
 poll();
 </script>
