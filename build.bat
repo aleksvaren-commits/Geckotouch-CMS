@@ -49,7 +49,7 @@ if errorlevel 1 goto failed
 echo.
 echo BUILD SUCCESS: dist\Geckotouch-CMS-Setup.exe
 echo Full log: "%LOG%"
-pause
+if not defined CI pause
 exit /b 0
 
 :no_node
@@ -69,5 +69,5 @@ echo.
 echo BUILD FAILED. Details are in build.log:
 echo "%LOG%"
 if exist "%LOG%" type "%LOG%"
-pause
+if not defined CI pause
 exit /b 1
