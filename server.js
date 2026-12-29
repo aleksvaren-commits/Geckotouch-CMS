@@ -514,7 +514,7 @@ const srv=http.createServer(async(req,res)=>{try{
  if(pp[0]==='api'&&pp[1]==='devices'&&pp[2]){const i=db.devices.findIndex(x=>x.id===pp[2]);if(i<0)return send(res,404,{error:'Нет такой панели'});const d=db.devices[i];
   if(pp[3]==='screenshot'&&m==='GET'){
    const file=path.join(SHOT,d.id+'.jpg');if(!d.screenshotAt||!fs.existsSync(file))return send(res,404,{error:'Скриншот ещё не получен'});
-   res.writeHead(200,{'Content-Type':'image/jpeg','Cache-Control':'no-store','Content-Length':fs.statSync(file).size});fs.createReadStream(file).pipe(res);return
+   const stream=fs.createReadStream(file);res.writeHead(200,{'Content-Type':'image/jpeg','Cache-Control':'no-store','Content-Length':fs.statSync(file).size});res.on('close',()=>{if(!res.writableEnded)stream.destroy()});stream.on('error',err=>{log('Ошибка чтения скриншота: '+err.message);if(!res.headersSent)res.writeHead(500);if(!res.destroyed)res.destroy()});stream.pipe(res);return
   }
   if(pp[3]==='screenshot'&&m==='POST'){
    if(!online(d))return send(res,409,{error:'Панель сейчас не в сети'});
@@ -528,9 +528,10 @@ const srv=http.createServer(async(req,res)=>{try{
    if('useGroup' in b)d.useGroup=!!b.useGroup;save();return send(res,200,{ok:1})}}
  if(p==='/api/media'&&m==='POST'){const name=decodeURIComponent(req.headers['x-filename']||'file'),ext=path.extname(name).toLowerCase();
   if(!TYPES[ext])return send(res,400,{error:'Поддерживаются изображения, видео и табличные файлы XLSX, XLS, CSV'});
-  const f=uid()+ext,w=fs.createWriteStream(path.join(MED,f));req.pipe(w);
-  await new Promise((ok,no)=>{w.on('finish',ok);w.on('error',no);req.on('error',no)});
-  const r={id:uid(),name,type:TYPES[ext],file:f,size:fs.statSync(path.join(MED,f)).size,added:Date.now()};db.media.push(r);save();return send(res,200,r)}
+  const f=uid()+ext,filePath=path.join(MED,f),w=fs.createWriteStream(filePath);
+  try{await new Promise((ok,no)=>{let settled=false;const done=(err)=>{if(settled)return;settled=true;if(err){w.destroy();no(err)}else ok()};w.once('finish',()=>done());w.once('error',done);req.once('aborted',()=>done(new Error('Загрузка прервана клиентом')));req.once('error',done);req.pipe(w)})}
+  catch(err){try{fs.unlinkSync(filePath)}catch{}throw err}
+  const r={id:uid(),name,type:TYPES[ext],file:f,size:fs.statSync(filePath).size,added:Date.now()};db.media.push(r);save();return send(res,200,r)}
  if(pp[0]==='api'&&pp[1]==='media'&&pp[2]&&m==='DELETE'){const r=db.media.find(x=>x.id===pp[2]);
   if(r){if(r.file)fs.unlink(path.join(MED,r.file),()=>{});if(r.type==='table'&&r.tableId){const tid=r.tableId,source=db.tables.find(t=>t.id===tid),fileId=source?.mediaFileId;if(fileId){const raw=db.media.find(x=>x.id===fileId);if(raw?.file)fs.unlink(path.join(MED,raw.file),()=>{});db.media=db.media.filter(x=>x.id!==fileId)}db.tables=db.tables.filter(t=>t.id!==tid);const removed=db.widgets.filter(w=>w.type==='table'&&w.config&&w.config.sourceTableId===tid).map(w=>w.id);db.widgets=db.widgets.filter(w=>!removed.includes(w.id));db.playlists.forEach(l=>l.items=l.items.filter(i=>!removed.includes(i.widgetId)));}db.media=db.media.filter(x=>x!==r);db.playlists.forEach(l=>l.items=l.items.filter(i=>i.mediaId!==r.id));save()}return send(res,200,{ok:1})}
  if(p==='/api/groups'&&m==='POST'){const b=await body(req),g={id:uid(),name:String(b.name||'Группа').slice(0,80),preset:null,text:null,bg:null,textColor:null,playlistId:null,playlist2Id:null,playlist3Id:null,playlist4Id:null};db.groups.push(g);save();return send(res,200,g)}
