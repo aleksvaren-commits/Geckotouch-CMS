@@ -321,7 +321,7 @@ const online=d=>Date.now()-(d.lastSeen||0)<90000;
 function serve(req,res,p,cache){ // файл с поддержкой Range (нужно для видео)
  fs.stat(p,(e,st)=>{if(e||!st.isFile()){if(!res.headersSent){res.writeHead(404);res.end('Не найдено')}return}
   const h={'Content-Type':MIME[path.extname(p).toLowerCase()]||'application/octet-stream','Accept-Ranges':'bytes'};if(cache)h['Cache-Control']='public, max-age=31536000, immutable';
-  const m=/bytes=(\\d*)-(\\d*)/.exec(req.headers.range||'');let opts;
+  const m=/bytes=(\d*)-(\d*)/.exec(req.headers.range||'');let opts;
   if(m&&(m[1]||m[2])){let a=m[1]?+m[1]:st.size-+m[2],b=m[1]&&m[2]?+m[2]:st.size-1;b=Math.min(b,st.size-1);
    if(a>b||a>=st.size){res.writeHead(416);return res.end()}
    opts={start:a,end:b};res.writeHead(206,{...h,'Content-Range':'bytes '+a+'-'+b+'/'+st.size,'Content-Length':b-a+1})}
