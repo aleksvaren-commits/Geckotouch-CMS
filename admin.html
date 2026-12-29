@@ -1587,6 +1587,7 @@ const FIELDS={devices:['name','rotation','groupId','useGroup','designProfileId',
 let AUTH=null,poll=null,loadSeq=0,S={devices:[],groups:[],organizations:[],media:[],widgets:[],playlists:[],tables:[],broadcasts:[],designProfiles:[],settings:{defaultDesignProfileId:'sys-light-theme'},urls:[],users:[],publicUrl:''},tab='devices',sub='media',cur=null,currentOrgId=null,pop={},gd={},dr={},broadcastDrafts={};
 let scheduleDraft={className:'1А',title:'Расписание',day:'Понедельник',aspect:'16:9',template:'apple',designMode:'profile',designProfileId:'sys-light-theme',backgroundMode:'gradient',bg1:'#edf2f8',bg2:'#dce8f7',accent:'#007aff',gradientAngle:135,font:'system',lessons:[{subject:'Математика',time:''},{subject:'Русский язык',time:''},{subject:'Литература',time:''}]};
 let menuDraft={title:'Меню',subtitle:'Выберите блюдо',aspect:'16:9',designMode:'profile',designProfileId:'sys-gecko-theme',template:'apple',backgroundMode:'gradient',backgroundColor:'#F3F6F4',backgroundColor2:'#FFFFFF',backgroundImageId:'',panelColor:'#ffffff',panelOpacity:94,textColor:'#202936',accent:'#16833A',font:'system',items:[{name:'Позиция меню 1',description:'Описание блюда',price:'250 ₽'},{name:'Позиция меню 2',description:'Описание блюда',price:'320 ₽'},{name:'Позиция меню 3',description:'Описание блюда',price:'180 ₽'}]};
+let menuBackgroundImage={file:null,image:null,loading:false,error:false};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let tt;const say=(t,ok)=>{const el=$('#toast');clearTimeout(tt);if(!t){el.className='';return}el.textContent=t;el.className='show '+(ok?'ok':'err');tt=setTimeout(()=>el.className='',ok?2200:6000)};
@@ -2503,7 +2504,17 @@ function drawMenuGenerator(){
  };
  if(menuDraft.backgroundMode==='image'){
   const m=(S.media||[]).find(x=>x.id===menuDraft.backgroundImageId);
-  if(m&&m.file){const img=new Image();img.onload=()=>{const scale=Math.max(W/img.width,H/img.height),iw=img.width*scale,ih=img.height*scale;c.drawImage(img,(W-iw)/2,(H-ih)/2,iw,ih);c.fillStyle='rgba(10,20,20,.12)';c.fillRect(0,0,W,H);paint()};img.onerror=paint;img.src='/media/'+encodeURIComponent(m.file);return}
+  if(m&&m.file){
+   if(menuBackgroundImage.file!==m.file){
+    const img=new Image();menuBackgroundImage={file:m.file,image:img,loading:true,error:false};
+    img.onload=()=>{if(menuBackgroundImage.image!==img)return;menuBackgroundImage.loading=false;drawMenuGenerator()};
+    img.onerror=()=>{if(menuBackgroundImage.image!==img)return;menuBackgroundImage.loading=false;menuBackgroundImage.error=true;paint()};
+    img.src='/media/'+encodeURIComponent(m.file);
+   }
+   const img=menuBackgroundImage.image;
+   if(img&&img.complete&&img.naturalWidth){const scale=Math.max(W/img.width,H/img.height),iw=img.width*scale,ih=img.height*scale;c.drawImage(img,(W-iw)/2,(H-ih)/2,iw,ih);c.fillStyle='rgba(10,20,20,.12)';c.fillRect(0,0,W,H);paint();return}
+   if(menuBackgroundImage.loading)return;
+  }
  }
  paint();
 }
